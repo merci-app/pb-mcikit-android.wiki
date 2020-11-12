@@ -20,10 +20,10 @@ maven { url 'https://dl.bintray.com/merci-app/merci-kit-pernambucanas' }
 Em seguida adicione adicione a dependência mci-kit no gradle do seu aplicativo:
 ```groovy
 dependencies {
-    implementation 'kit.merci:mci-kit:1.7.0'
-    implementation 'kit.merci:mci-market-place:1.7.0'
-    implementation 'kit.merci:mci-pay:1.7.0'
-    implementation 'kit.merci:mci-withdraw:1.7.0'
+    implementation 'kit.merci:mci-kit:1.8.0'
+    implementation 'kit.merci:mci-market-place:1.8.0'
+    implementation 'kit.merci:mci-pay:1.8.0'
+    implementation 'kit.merci:mci-withdraw:1.8.0'
 }
 ```
 
@@ -33,8 +33,8 @@ o seguinde:
 
 ```groovy
 dependencies {
-    implementation 'kit.merci:mci-kit:1.7.0'
-    implementation 'kit.merci:mci-pay:1.7.0'
+    implementation 'kit.merci:mci-kit:1.8.0'
+    implementation 'kit.merci:mci-pay:1.8.0'
 }
 ```
 
