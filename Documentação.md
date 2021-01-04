@@ -2,9 +2,11 @@
 
 ## Pré-Requisitos
 ````groovy
-    - Android Version: 4.3 ou superior
+    - Android Version: 5.0 ou superior
     - Kotlin: 1.3.31 ou superior
     - Androidx
+
+Obs: até a versão 1.8.1 a SDK suportava Android 4.3 ou superior
 ````
 
 ## Dependências:
