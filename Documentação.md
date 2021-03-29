@@ -5,6 +5,7 @@
 - Android Version: 5.0 ou superior
 - Kotlin: 1.3.31 ou superior
 - Androidx
+- Compatibilidade com Java 8
 
 Obs: até a versão 1.8.1 a SDK suportava Android 4.3 ou superior
 ````
