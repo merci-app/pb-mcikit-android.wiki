@@ -14,7 +14,7 @@ O serviço que estávamos utilizando está sendo descontinuado e por isso estamo
   maven { url "https://packagecloud.io/priv/{KEY}/merci-app/merci-kit-pernambucanas/maven2" }
 ```
 
-3. As dependências continuam as mesmas será necessário somente mudar para versão **1.8.2**
+3. As dependências continuam as mesmas, porém será necessário somente mudar para versão **1.8.2**
 ```groovy
   implementation 'kit.merci:mci-kit:1.8.2'
   implementation 'kit.merci:mci-market-place:1.8.2'
